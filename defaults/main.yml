@@ -1,0 +1,7 @@
+---
+lighthouse_repo: "https://github.com/VKCOM/lighthouse.git"
+lighthouse_branch: "master"
+lighthouse_dir: "/var/www/lighthouse"
+
+lighthouse_nginx_port: 80
+lighthouse_server_name: "_"
